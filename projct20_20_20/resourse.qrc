@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>sound.wav</file>
+        <file>20.png</file>
+        <file>help.txt</file>
+        <file>help.html</file>
+    </qresource>
+</RCC>

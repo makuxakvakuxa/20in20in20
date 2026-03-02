@@ -1,0 +1,96 @@
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.creator
+*.creator.user
+*.creator.user.*
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+*.autosave
+*.cbp
+*.user
+*.depend
+*.layout
+*.lock
+*_qmake.py
+
+# Папки сборки (Release/Debug)
+build-*/
+
+# Относительные пути к нашим папкам
+/build-projct20_20_20-Desktop_Qt_5_12_12_MinGW_64_bit-Release/
+/build-projct20_20_20-Desktop_Qt_5_12_12_MinGW_64_bit-Debug/
+
+# Более общие правила для Qt
+*-build-*/
+*-build-Desktop*/
+build-*/
+*-build*/
+
+# Временные файлы сборки
+Makefile
+Makefile.*
+*.o
+*.obj
+*.moc
+*.moc_*
+*.moc.cpp
+*.ui
+*.ui.h
+*.qmake.stash
+*.qmake.cache
+*.qmake.internal.cache
+*.qmake.super
+*.qmake.stash.*
+*.qmake.log
+*.qmake.vars
+
+# Папки с объектными файлами
+release/
+debug/
+release_*/
+debug_*/
+*/release/
+*/debug/
+*/release_*/
+*/debug_*/
+
+# Ресурсы и сгенерированные файлы
+*.moc
+*.moc_*
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qrc.dep
+*.qrc.vars
+*.qrc.log
+
+# Временные файлы компилятора
+*.ilk
+*.pdb
+*.exp
+*.lib
+*.dll
+*.exe
+*.exe.manifest
+
+# Папки IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.*.sw?
+._*
+
+# Файлы сборки Qt Creator
+*.buildlog
+*.build
+*.build-*
+*.build_*
+
+# Файлы пользовательских настроек
+*.user
+*.user.ini
+*.user.dct
